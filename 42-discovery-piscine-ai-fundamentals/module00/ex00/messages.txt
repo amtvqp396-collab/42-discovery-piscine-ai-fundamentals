@@ -1,0 +1,153 @@
+# MESSAGE 1
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:**
+
+Write me an email for my boss.
+
+- **Result:**
+
+Sure! What is the purpose of the email?
+
+Tell me the purpose, and I'll write a professional email in English.
+
+- **Improved prompt:**
+
+I am a project manager at Lumio, a company that makes lamps and light fittings. My manager's name is Marek. The company is moving its headquarters to Magrathea in 5 weeks, and I have decided to move too.
+
+Write a professional and polite email to Marek asking for details about the relocation:
+- What is the exact moving date and time?
+- What should employees prepare before moving?
+- Which moving expenses will the company cover?
+- Will the company provide support for employees and their families?
+
+Keep the email clear, concise, and professional.
+
+- **Result:**
+
+Hi Marek,
+
+I hope you are doing well.
+
+As Lumio is moving its headquarters to Magrathea in five weeks, I would like to ask for some details about the relocation process.
+
+Could you please clarify the following points?
+
+- What is the exact moving date and time?
+- What should employees prepare before the move?
+- Which moving expenses will the company cover?
+- Will the company provide any support for employees and their families?
+
+Since I am planning to relocate with my family, having this information would help me prepare and organize everything in advance.
+
+Thank you for your time and support. I look forward to hearing from you.
+
+Best regards,
+
+Project Manager  
+Lumio
+
+- **What made the difference:**
+
+I provided clear context about my role, the company, my manager, and the upcoming relocation. I also specified exactly what information I needed and asked for a professional, polite, and well-organized email.
+
+---
+
+# MESSAGE 2
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:**
+
+Dinner idea.
+
+- **Result:**
+
+How about making chicken Alfredo pasta for dinner?
+
+Enjoy your dinner!
+
+- **Improved prompt:**
+
+I live with my partner and our two children, aged 9 and 6. We are preparing to move to another planet in 5 weeks, so our home is full of moving boxes and we are very busy.
+
+Suggest one easy, healthy, and affordable dinner for 4 people. It should:
+- Take no more than 20 minutes to prepare.
+- Be suitable for children.
+- Use simple ingredients.
+- Require minimal cooking equipment and cleanup.
+
+Give me the ingredients, quantities, and step-by-step instructions.
+
+- **Result:**
+
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio is planning to relocate its headquarters to Magrathea in five weeks, I have decided to move with the company and would appreciate some additional information about the relocation process.
+
+Could you please provide details about the following?
+
+- What is the exact date and time of the move?
+- What should employees prepare before relocating?
+- Which relocation expenses will the company cover?
+- Will the company provide any support for employees and their families?
+
+Since I will be relocating with my family, this information will help me plan and prepare accordingly.
+
+Thank you for your time and assistance. I look forward to your response.
+
+Best regards,
+
+Project Manager  
+Lumio
+
+- **What made the difference:**
+
+I provided specific context about my company, my decision to relocate with my family, and the information I needed. This helped the AI generate a more relevant, detailed, and professional email.
+
+---
+
+# MESSAGE 3
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:**
+
+Explain pensions.
+
+- **Result:**
+
+A pension is money that a person receives regularly after retiring from work.
+
+During their working years, employees usually contribute part of their salary to a pension system. Sometimes employers and governments contribute too.
+
+When employees reach retirement age, they may receive monthly payments to help cover their living expenses.
+
+- **Improved prompt:**
+
+My 9-year-old child asked me why their grandmother does not work anymore.
+
+Explain the concept of pensions and retirement in a way that a 9-year-old child can easily understand.
+
+Use simple words and a relatable everyday example. Keep the explanation short, friendly, and reassuring. Avoid complicated financial terms.
+
+- **Result:**
+
+### Why Doesn't Grandma Work Anymore?
+
+You know how Grandma used to go to work every day? When people get older and have worked for many years, they can stop working. This is called **retirement**.
+
+Think about a piggy bank. When you put a little money into it every week, you save money for later.
+
+A **pension** is similar. People may receive money every month after they stop working, so they can still buy food, clothes, and other things they need.
+
+So, Grandma doesn't work anymore because she has retired. Now she can relax, enjoy her hobbies, and spend more time with her family.
+
+**Retirement is like taking a well-deserved rest after many years of hard work!**
+
+- **What made the difference:**
+
+I provided the child's age and explained the situation behind the question. I also asked for simple language, an everyday example, and a short, friendly, and reassuring explanation. This helped the AI create an answer that a 9-year-old child could easily understand.
