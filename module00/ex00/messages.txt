@@ -1,158 +1,91 @@
 MESSAGE 1
+- Tool used:Gemini
+- Original prompt:write me an email for my boss
+- Result:The AI ​​generated a blank email draft ready for editing, without including any specific details, as the subject or purpose of the email had not been specified.
+- Improved prompt:I am a project manager at Lumio, a 40-person company that makes lamps and light fittings. Lumio is moving its headquarters from Light City (planet Ursa Minor Beta) to the planet Magrathea, and I have decided to follow. I am moving in 5 weeks, and I am also launching the AUBE lamp range for the client Bazar Betelgeuse in 6 weeks.
 
-- **Tool used:** ChatGPT
+Write a short, polite and professional email to my manager, Marek. I want to ask him how the move will work: the exact date and time, what everyone has to prepare, and what the company covers.
 
-- **Original prompt:**
+Constraints: maximum 150 words, friendly but professional tone.
+Format: an email with a subject line, a greeting, a short list of my 3 questions, and a closing.
 
-Write me an email for my boss.
+- Result:I drafted this for you.
 
-- **Result:**
-
-Sure! What is the purpose of the email?
-
-Tell me what you need to communicate, and I can write a professional email.
-
-- **Improved prompt:**
-
-I am a project manager at Lumio, a company that makes lamps and light fittings. My manager's name is Marek. The company is moving its headquarters to Magrathea in 5 weeks, and I have decided to move with my family too.
-
-Write a professional and polite email to Marek asking for details about the relocation:
-- What is the exact moving date and time?
-- What should employees prepare before moving?
-- Which moving expenses will the company cover?
-- Will the company provide support for employees and their families?
-
-Keep the email clear, concise, and professional.
-
-- **Result:**
-
-Subject: Questions About the Relocation to Magrathea
+ Magrathea Relocation Logistics & Timeline
 
 Hi Marek,
 
-I hope you are doing well.
+As we get closer to our headquarters relocation to Magrathea in five weeks, I want to make sure my personal move stays aligned with the AUBE lamp range launch for Bazar Betelgeuse the following week.
 
-As Lumio is moving its headquarters to Magrathea in five weeks, and I am planning to relocate with my family, I would appreciate some information about the moving arrangements.
+Could you please share a few details on how the relocation will work?
+1. What are the exact date and time scheduled for our departure from Light City?
+2. What do team members need to prepare or pack in advance?
+3. Which relocation expenses and logistics will Lumio cover?
 
-Could you please clarify the following points?
-
-- What is the exact date and time of the move?
-- What should employees prepare before relocating?
-- Which moving expenses will the company cover?
-- Will the company provide any support for employees and their families?
-
-This information will help me plan and prepare for the move.
-
-Thank you for your time and support. I look forward to hearing from you.
+Thanks in advance for the update—I am excited for the move and want to ensure everything goes smoothly on both fronts.
 
 Best regards,
+- What made the difference:I gave the AI my situation (the move and the AUBE launch), my goal, the tone and word limit, and the exact format I wanted.
 
-Project Manager  
-Lumio
 
-- **What made the difference:**
 
-I provided clear context about my role, company, manager, relocation, and family, and specified exactly what information I needed in a professional email.
 
----
+
 
 MESSAGE 2
+- Tool used:Gemini
+- Original prompt:dinner idea
+- Result:The AI ​​suggested four quick and varied dinner options (such as shakshuka, lemon chicken with rice, halloumi sandwiches, and lentil soup), accompanied by an illustrative image, and then asked about available ingredients to tailor the recipe.
+- Improved prompt:I am a project manager and I live with my partner and my 2 children, aged 9 and 6, so there are 4 people at the table. We are moving in 5 weeks, so our kitchen is half packed in moving boxes, and I only have a pan, a pot and a few basic tools.
 
-- **Tool used:** ChatGPT
+Give me 3 dinner ideas for tonight. Constraints: ready in 30 minutes maximum, simple ingredients from a normal supermarket, kid-friendly, and not too much washing up.
+Format: for each idea, give the name, the ingredients list, and the steps in 4 lines maximum.
 
-- **Original prompt:**
+- Result:**1. One-Pot Cheesy Tomato Pasta**
 
-Dinner idea.
+* **Ingredients:** 400g short pasta (penne or fusilli), 1 jar (400g) passata or marinara sauce, 750ml water or vegetable broth, 150g shredded cheddar or mozzarella, 1 tbsp olive oil, salt.
+* **Steps:**
+1. Combine pasta, sauce, water, olive oil, and a pinch of salt in your pot and bring to a boil.
+2. Simmer uncovered for 12–15 minutes, stirring occasionally, until the pasta is tender and most liquid is absorbed.
+3. Turn off the heat and stir in the shredded cheese until melted and creamy.
+4. Serve straight from the pot into bowls.
 
-- **Result:**
+**2. Crispy Chicken & Cheese Quesadillas**
 
-How about making chicken Alfredo pasta for dinner?
+* **Ingredients:** 4 large flour tortillas, 2 cups shredded rotisserie chicken, 2 cups shredded mild cheddar, 1 can (150g) sweetcorn (drained), 1 tbsp butter or oil.
+* **Steps:**
+1. Lay tortillas flat and layer cheese, shredded chicken, and sweetcorn onto one half of each tortilla, then fold over.
+2. Melt a little butter in your pan over medium heat and cook 2 quesadillas at a time for 2–3 minutes per side until golden and melted.
+3. Repeat with the remaining 2 quesadillas, then slice into wedges.
+4. Serve with store-bought salsa or mild yogurt dip on the side.
 
-Enjoy your dinner!
+**3. 15-Minute Egg Fried Rice**
 
-- **Improved prompt:**
+* **Ingredients:** 2 pouches (500g total) pre-cooked microwave rice, 4 eggs, 1 cup frozen peas and diced carrots, 3 tbsp soy sauce, 1 tbsp sesame or vegetable oil.
+* **Steps:**
+1. Heat the oil in your pan over medium-high heat and scramble the eggs until just set, then push them to one side.
+2. Add the frozen peas and carrots to the other side of the pan and stir-fry for 2 minutes until thawed.
+3. Tip in the pre-cooked rice and soy sauce, tossing everything together for 3–4 minutes until piping hot.
+4. Spoon directly from the pan into four bowls.
 
-I live with my partner and our two children, aged 9 and 6. We are preparing to move to another planet in 5 weeks, so our home is full of moving boxes and we are very busy.
+- What made the difference:I told the AI about my family of 4 with two children, my half-packed kitchen, and the limits (30 minutes, simple ingredients, little washing up), so the ideas were realistic for my situation.
 
-Suggest one easy, healthy, and affordable dinner for 4 people. It should:
-- Take no more than 20 minutes to prepare.
-- Be suitable for children.
-- Use simple ingredients.
-- Require minimal cooking equipment and cleanup.
 
-Give me the ingredients, quantities, and step-by-step instructions.
 
-- **Result:**
 
-Quick Chicken and Vegetable Wraps (20 Minutes)
-
-Ingredients for 4 people:
-- 4 medium tortillas or flatbreads.
-- 400g boneless chicken breast.
-- 1 carrot, grated.
-- 1 bell pepper, thinly sliced.
-- 1 tomato, chopped.
-- 2 tablespoons plain yogurt.
-- 1 tablespoon cooking oil.
-- A little salt.
-
-Preparation:
-
-1. Heat the cooking oil in a frying pan.
-2. Add the chicken strips and cook for 8–10 minutes, until fully cooked.
-3. Add the sliced bell pepper and grated carrot. Cook for another 3–4 minutes.
-4. Mix the yogurt and chopped tomato in a small bowl.
-5. Fill each tortilla with the chicken and vegetables.
-6. Add the yogurt mixture, fold the wraps, and serve.
-
-This meal is simple, affordable, and suitable for children. It requires only one frying pan and one small bowl, making cleanup easy.
-
-Make sure the chicken is fully cooked before serving.
-
-- **What made the difference:**
-
-I explained that I was preparing dinner for a family of four with two young children during a busy move, and I specified the preparation time, budget, ingredients, cooking equipment, and format I wanted.
-
----
 
 MESSAGE 3
+- Tool used:Gemini
+- Original prompt:explain pensions
+- Result:The AI ​​provided a simple, structured explanation of the concept of pensions and their three phases, including a table comparing the main types (defined benefit and defined contribution) along with key related terminology.
+- Improved prompt:My 9-year-old child asked me: "Why doesn't Grandma work anymore?" I want to explain what a pension is.
 
-- **Tool used:** ChatGPT
+Explain pensions in simple words that a 9-year-old can understand, with one fun everyday example (like a piggy bank or a game). Tone: warm and gentle.
+Constraints: maximum 120 words, no difficult words.
+Format: a short text I can read out loud to my child, followed by 2 easy questions I can ask them to check that they understood.
 
-- **Original prompt:**
+- Result:Grandma worked hard for many years, and now it is her turn to rest and enjoy her days. While she had a job, she put a little money away every month into a special grown-up money jar called a pension. Think of it like a giant piggy bank that fills up slowly over a long time. Now that Grandma is older, she does not have to go to work anymore because her special jar shares that saved money with her little by little so she can buy what she needs.
 
-Explain pensions.
-
-- **Result:**
-
-A pension is money that a person receives regularly after retiring from work.
-
-During their working years, employees usually contribute part of their salary to a pension system. Sometimes employers and governments contribute too.
-
-When employees reach retirement age, they may receive monthly payments to help cover their living expenses.
-
-- **Improved prompt:**
-
-My 9-year-old child asked me why their grandmother does not work anymore.
-
-Explain the concept of pensions and retirement in a way that a 9-year-old child can easily understand.
-
-Use simple words and a relatable everyday example. Keep the explanation short, friendly, and reassuring. Avoid complicated financial terms.
-
-- **Result:**
-
-Why Doesn't Grandma Work Anymore?
-
-You know how Grandma used to go to work every day? When people get older and have worked for many years, they can stop working. This is called retirement.
-
-Think about a piggy bank. When you put a little money into it every week, you save money for later.
-
-A pension is similar. People may receive money every month after they stop working, so they can still buy food, clothes, and other things they need.
-
-So, Grandma doesn't work anymore because she has retired. Now she can relax, enjoy her hobbies, and spend more time with her family.
-
-Retirement is like taking a well-deserved rest after many years of hard work!
-
-- **What made the difference:**
-
-I provided the child's age and explained the situation behind the question. I also requested simple language, an everyday example, and a short, friendly, and reassuring explanation.
+1. What was the pension like in our story?
+2. Why does Grandma still have money to spend now that she is not working?
+- What made the difference:I said who the explanation was for (my 9-year-old), why they were asking, and the tone, length and format I wanted, so the AI used simple words and a fun example.
