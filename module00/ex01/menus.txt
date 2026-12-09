@@ -1,133 +1,70 @@
-7 Discovery Piscine - AI Fundamentals — 42 Amman
-
 FOOD SPOTTED IN THE FRIDGE
-
-Confirmed items
-
-Vegetables: - Carrots. - Shredded carrots. - Red bell pepper. - Green
-bell pepper. - Lettuce or leafy greens. - Cherry tomatoes. - Tomatoes.
-
-Fruits: - Strawberries. - Red and green grapes. - Pineapple chunks.
-
-Dairy Products and Eggs: - Skyr yogurt. - St Môret cream cheese. -
-Milk. - Eggs. - Other yogurt containers.
-
-Sauces and Condiments: - Heinz tomato ketchup. - Mustard. - Mayonnaise.
-
-Drinks: - Pressade orange juice. - Orange juice. - Coca-Cola. - Evian
-water. - San Pellegrino sparkling water. - Alpro almond drink. - Wine
-bottles.
-
-Uncertain items (not confirmed)
-
--   Packaged meat or cold cuts.
--   Some cheese packages.
--   Contents of several glass jars.
--   Prepared-food containers.
--   Some sauces and spreads.
--   Exact contents of the bottom refrigerator drawer.
+- Top shelf: Skyr yogurt tub, container of fresh strawberries, small white tub of dip/spread (unsure of exact flavor), glass jar of cream/sauce (unsure), small container of leafy greens, St Môret cream cheese tub, yellow jar of mustard/sauce (unsure).
+- Second shelf: Small jar of tartar sauce/mayonnaise, packaged sliced deli meat (avoiding pork/ham), packaged pre-made sandwiches/baguettes, container of cherry tomatoes.
+- Third shelf: Container of mixed lettuce/greens, container of grated carrots, large container of cherry tomatoes and mixed salad vegetables.
+- Fourth shelf: 4 bottles of wine/cooking wine.
+- Fifth shelf: Container of red grapes, small container of diced pineapple or melon (unsure which fruit).
+- Sixth shelf: Activia yogurt cups, small deli tubs (hummus/salads, unsure of exact varieties), round bowl of prepared pasta/couscous salad, jar of dip/spread (unsure).
+- Crisper drawers: Whole carrots, red bell pepper, green bell pepper/zucchini (unsure), apples, oranges, pears, and packaged meats/sausages in the bottom drawer (avoiding pork).
+- Fridge door (top to bottom): Brown eggs, jars of jam/marmalade, jar of nut/seed butter or tahini (unsure—avoid on Day 3), jar of green pesto/relish (unsure—avoid on Day 3), jar of pickled vegetables/sundried tomatoes, salad dressing bottle, yellow mustard, Heinz tomato ketchup, mayonnaise jar, BBQ/brown sauce bottle, Lactel cow's milk carton, Pressade orange juice carton, bottle of orange juice, Coca-Cola bottle, Evian water bottle, San Pellegrino sparkling water bottle, bottle of milk/ayran, Alpro almond milk carton (contains nuts—avoid on Day 3).
 
 DINNERS FOR THE NEXT 5 DAYS
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Middle Eastern Vermicelli Rice with Pan-Seared Chicken, Sautéed Carrots & Peppers, plus Fresh Fruit Cups for Dessert | 4 | Whole carrots, red bell pepper, green bell pepper/zucchini, strawberries, diced pineapple/melon | 25 mins |
+| Day 2 | Creamy St Môret Tomato Pasta with Grated Carrots, Paired with Pre-Made Couscous/Pasta Salad & Deli Tubs (Vegetarian) | 4 | St Môret cream cheese, cherry tomatoes, grated carrots, round bowl of prepared pasta/couscous salad, small deli tubs (hummus/salads) | 20 mins |
+| Day 3 | One-Pan Kofta (Spiced Beef/Lamb) with Tomato Sauce, Rice & Fresh Salad + Skyr Mint Dip (Nut-Free for Sam) | 5 | Cherry tomatoes, mixed lettuce/greens, mixed salad vegetables, Skyr yogurt tub | 30 mins |
+| Day 4 | Pan-Toasted Deli Baguettes & Pan-Seared Halal Beef/Chicken Sausages with Lettuce Salad, Salad Dressing & Sliced Apples/Pears | 4 | Packaged pre-made sandwiches/baguettes, mixed lettuce/greens, salad dressing bottle, yellow mustard, apples, pears | 15 mins |
+| Day 5 | Quick Shakshuka (Poached Eggs in Tomato & Pepper Sauce) with Pita Bread, Followed by Red Grapes & Yogurt Cups (Vegetarian) | 4 | Brown eggs, cherry tomatoes, red bell pepper, red grapes, Activia yogurt cups | 20 mins |
 
-  --------------------------------------------------------------------------------------
-  Day   Dish                  People   Fridge items used                   Preparation
-                                                                           time
-  ----- --------------------- -------- ----------------------------------- -------------
-  Day 1 Vegetable Omelette    4        Eggs, cherry tomatoes, bell         20 min
-        with Fresh Salad               peppers, lettuce                    
-
-  Day 2 Creamy Tomato and     4        St Môret cream cheese, cherry       25 min
-        Vegetable Pasta                tomatoes, shredded carrots, leafy   
-                                       greens                              
-
-  Day 3 Mild Chicken and      5        Carrots, red and green bell         30 min
-        Vegetable Rice                 peppers, tomatoes                   
-
-  Day 4 Tuna and Fresh        4        Lettuce, tomatoes, shredded         15 min
-        Vegetable Sandwiches           carrots, mayonnaise, mustard        
-
-  Day 5 Minced Beef and       4        Carrots, bell peppers, tomatoes     30 min
-        Potato Vegetable                                                   
-        Skillet                                                            
-  --------------------------------------------------------------------------------------
+*Nut-Allergy Check for Day 3 (Sam):*
+- Checked **ground beef/lamb, plain rice, fresh cherry tomatoes, mixed lettuce/greens, mixed salad vegetables, olive oil, cumin, salt, and plain Skyr yogurt**: All naturally nut-free.
+- Excluded **Alpro almond milk, the unlabeled nut/seed butter jar on the top door shelf, the green pesto jar (often contains pine nuts/cashews), and all pre-made deli salads/spreads** from the Day 3 meal to eliminate hidden tree-nut or sesame/peanut risks.
+- Checked **store-bought Arabic pita bread** for the shopping list: Standard wheat pita (flour, water, yeast, salt) is nut-free, though bakery labels should be verified for "may contain nuts" warnings.
 
 SHOPPING LIST
+Aisle: Meat & Poultry
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Chicken breast fillets (600g) | 3.50 |
+| Minced beef/lamb for kofta (750g) | 5.25 |
+| Halal beef or chicken sausages (400g) | 3.20 |
+Total: 11.95 JOD
 
-Aisle: Meat and Protein
+Aisle: Pasta, Rice & Grains
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Basmati or Egyptian short-grain rice (2 kg) | 2.80 |
+| Vermicelli noodles / Sha'riyeh (1 pack) | 0.65 |
+| Penne or fusilli pasta (500g) | 0.85 |
+Total: 4.30 JOD
 
-  Item                    Estimated price (JOD)
-  ----------------------- -----------------------
-  Chicken breast (700g)   3.49 JOD
-  Minced beef (500g)      2.16 JOD
-  Canned tuna (2 cans)    2.60 JOD
-  Subtotal                8.25 JOD
+Aisle: Produce
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Yellow onions (1 kg) | 0.60 |
+| Garlic (1 bulb) | 0.35 |
+| Fresh parsley & mint (1 bunch each) | 0.50 |
+Total: 1.45 JOD
 
-Aisle: Grains and Bakery
+Aisle: Canned & Jarred Goods
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Tomato paste (1 small can) | 0.50 |
+| Crushed/peeled tomatoes (1 can, 400g) | 0.90 |
+Total: 1.40 JOD
 
-  Item               Estimated price (JOD)
-  ------------------ -----------------------
-  White rice (1kg)   1.10 JOD
-  Pasta (500g)       1.25 JOD
-  Bread (1 loaf)     0.83 JOD
-  Subtotal           3.18 JOD
+Aisle: Bakery
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Arabic pita bread (2 packs, verified nut-free) | 0.80 |
+Total: 0.80 JOD
 
-Aisle: Vegetables
+Aisle: Pantry, Oils & Spices
+| Item | Estimated price (JOD) |
+|------|------------------------|
+| Olive oil (small bottle, 250ml) | 2.50 |
+| Mild spices (cumin & sweet paprika packets) | 1.40 |
+Total: 3.90 JOD
 
-  Item             Estimated price (JOD)
-  ---------------- -----------------------
-  Potatoes (1kg)   0.62 JOD
-  Onions (500g)    0.28 JOD
-  Subtotal         0.90 JOD
-
-Aisle: Cooking Essentials
-
-  Item                    Estimated price (JOD)
-  ----------------------- -----------------------
-  Cooking oil (1 litre)   1.78 JOD
-  Salt (1kg)              0.39 JOD
-  Subtotal                2.17 JOD
-
-Aisle: Conditional Purchases
-
-  --------------------------------------------------------------------------
-  Item           Estimated price (JOD)
-  -------------- -----------------------------------------------------------
-  Eggs — only    Up to 1.06 JOD
-  the missing    
-  quantity       
-  needed to      
-  reach 8 eggs   
-
-  St Môret cream Up to 1.32 JOD
-  cheese (150g)  
-  — purchase     
-  only if the    
-  refrigerator   
-  supply is      
-  insufficient   
-
-  Subtotal       2.38 JOD
-  (maximum)      
-  --------------------------------------------------------------------------
-
-Shopping cost calculation: - Meat and protein: 8.25 JOD - Grains and
-bakery: 3.18 JOD - Vegetables: 0.90 JOD - Cooking essentials: 2.17 JOD -
-Base shopping total: 14.50 JOD - Conditional purchases (maximum): 2.38
-JOD - Maximum shopping cost: 16.88 JOD
-
-Budget: - Budget limit: €60 ≈ 46.25 JOD - Remaining budget after maximum
-shopping cost: 29.37 JOD
-
-WARNING
-
-Day 3 is for Sam, who has a nut allergy. Do not use almond milk or
-almond-based products. Check the actual ingredient labels and allergen
-warnings of every packaged ingredient before use. Look for nuts and
-possible hidden nuts, including precautionary warnings such as “may
-contain nuts.” Do not use products with unclear ingredients or
-unreadable labels, and never assume a product is safe without verifying
-its actual packaging. Wash hands and thoroughly clean work surfaces,
-chopping boards, knives, pots and utensils. Use clean equipment and keep
-ingredients and the finished meal away from nuts to prevent
-cross-contamination. If the allergen information is unclear, do not use
-the product for Sam.
+GRAND TOTAL: 23.80 JOD (well under the 50 JOD budget)
