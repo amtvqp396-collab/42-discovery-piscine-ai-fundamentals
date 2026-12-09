@@ -1,4 +1,4 @@
-# MESSAGE 1
+MESSAGE 1
 
 - **Tool used:** ChatGPT
 
@@ -10,11 +10,11 @@ Write me an email for my boss.
 
 Sure! What is the purpose of the email?
 
-Tell me the purpose, and I'll write a professional email in English.
+Tell me what you need to communicate, and I can write a professional email.
 
 - **Improved prompt:**
 
-I am a project manager at Lumio, a company that makes lamps and light fittings. My manager's name is Marek. The company is moving its headquarters to Magrathea in 5 weeks, and I have decided to move too.
+I am a project manager at Lumio, a company that makes lamps and light fittings. My manager's name is Marek. The company is moving its headquarters to Magrathea in 5 weeks, and I have decided to move with my family too.
 
 Write a professional and polite email to Marek asking for details about the relocation:
 - What is the exact moving date and time?
@@ -26,20 +26,22 @@ Keep the email clear, concise, and professional.
 
 - **Result:**
 
+Subject: Questions About the Relocation to Magrathea
+
 Hi Marek,
 
 I hope you are doing well.
 
-As Lumio is moving its headquarters to Magrathea in five weeks, I would like to ask for some details about the relocation process.
+As Lumio is moving its headquarters to Magrathea in five weeks, and I am planning to relocate with my family, I would appreciate some information about the moving arrangements.
 
 Could you please clarify the following points?
 
-- What is the exact moving date and time?
-- What should employees prepare before the move?
+- What is the exact date and time of the move?
+- What should employees prepare before relocating?
 - Which moving expenses will the company cover?
 - Will the company provide any support for employees and their families?
 
-Since I am planning to relocate with my family, having this information would help me prepare and organize everything in advance.
+This information will help me plan and prepare for the move.
 
 Thank you for your time and support. I look forward to hearing from you.
 
@@ -50,11 +52,11 @@ Lumio
 
 - **What made the difference:**
 
-I provided clear context about my role, the company, my manager, and the upcoming relocation. I also specified exactly what information I needed and asked for a professional, polite, and well-organized email.
+I provided clear context about my role, company, manager, relocation, and family, and specified exactly what information I needed in a professional email.
 
 ---
 
-# MESSAGE 2
+MESSAGE 2
 
 - **Tool used:** ChatGPT
 
@@ -82,35 +84,38 @@ Give me the ingredients, quantities, and step-by-step instructions.
 
 - **Result:**
 
-Dear Marek,
+Quick Chicken and Vegetable Wraps (20 Minutes)
 
-I hope you are doing well.
+Ingredients for 4 people:
+- 4 medium tortillas or flatbreads.
+- 400g boneless chicken breast.
+- 1 carrot, grated.
+- 1 bell pepper, thinly sliced.
+- 1 tomato, chopped.
+- 2 tablespoons plain yogurt.
+- 1 tablespoon cooking oil.
+- A little salt.
 
-As Lumio is planning to relocate its headquarters to Magrathea in five weeks, I have decided to move with the company and would appreciate some additional information about the relocation process.
+Preparation:
 
-Could you please provide details about the following?
+1. Heat the cooking oil in a frying pan.
+2. Add the chicken strips and cook for 8–10 minutes, until fully cooked.
+3. Add the sliced bell pepper and grated carrot. Cook for another 3–4 minutes.
+4. Mix the yogurt and chopped tomato in a small bowl.
+5. Fill each tortilla with the chicken and vegetables.
+6. Add the yogurt mixture, fold the wraps, and serve.
 
-- What is the exact date and time of the move?
-- What should employees prepare before relocating?
-- Which relocation expenses will the company cover?
-- Will the company provide any support for employees and their families?
+This meal is simple, affordable, and suitable for children. It requires only one frying pan and one small bowl, making cleanup easy.
 
-Since I will be relocating with my family, this information will help me plan and prepare accordingly.
-
-Thank you for your time and assistance. I look forward to your response.
-
-Best regards,
-
-Project Manager  
-Lumio
+Make sure the chicken is fully cooked before serving.
 
 - **What made the difference:**
 
-I provided specific context about my company, my decision to relocate with my family, and the information I needed. This helped the AI generate a more relevant, detailed, and professional email.
+I explained that I was preparing dinner for a family of four with two young children during a busy move, and I specified the preparation time, budget, ingredients, cooking equipment, and format I wanted.
 
 ---
 
-# MESSAGE 3
+MESSAGE 3
 
 - **Tool used:** ChatGPT
 
@@ -136,18 +141,18 @@ Use simple words and a relatable everyday example. Keep the explanation short, f
 
 - **Result:**
 
-### Why Doesn't Grandma Work Anymore?
+Why Doesn't Grandma Work Anymore?
 
-You know how Grandma used to go to work every day? When people get older and have worked for many years, they can stop working. This is called **retirement**.
+You know how Grandma used to go to work every day? When people get older and have worked for many years, they can stop working. This is called retirement.
 
 Think about a piggy bank. When you put a little money into it every week, you save money for later.
 
-A **pension** is similar. People may receive money every month after they stop working, so they can still buy food, clothes, and other things they need.
+A pension is similar. People may receive money every month after they stop working, so they can still buy food, clothes, and other things they need.
 
 So, Grandma doesn't work anymore because she has retired. Now she can relax, enjoy her hobbies, and spend more time with her family.
 
-**Retirement is like taking a well-deserved rest after many years of hard work!**
+Retirement is like taking a well-deserved rest after many years of hard work!
 
 - **What made the difference:**
 
-I provided the child's age and explained the situation behind the question. I also asked for simple language, an everyday example, and a short, friendly, and reassuring explanation. This helped the AI create an answer that a 9-year-old child could easily understand.
+I provided the child's age and explained the situation behind the question. I also requested simple language, an everyday example, and a short, friendly, and reassuring explanation.
