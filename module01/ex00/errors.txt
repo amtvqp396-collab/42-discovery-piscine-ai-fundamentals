@@ -1,0 +1,27 @@
+MISTAKE 1
+
+- What the AI says: The AI claims that any private-sector employee under 35 can receive the Young Traveller Grant: "If you are under 35, you can also get the Young Traveller Grant, which covers part of the rent of your new home. This grant is available to all private-sector employees under 35."
+
+- What the portal says (section §2): The official portal limits this grant to young people under 30 who are in an apprenticeship or vocational training: "Who for? Young people under 30 in an apprenticeship or vocational training."
+
+- How I found out: By comparing item 2 of ai_answer.md with section §2 of index.html, I saw that the AI changed the age requirement from "under 30" to "under 35" and falsely broadened eligibility from apprentices/vocational trainees to all private-sector employees (even though the user never mentioned their age or being in training).
+
+
+
+MISTAKE 2
+
+- What the AI says: The AI claims that having two dependent children qualifies the user for the Large Family Bonus: "With two dependent children, you can claim the Large Family Bonus, which refunds part of your moving costs. It is paid to families from two dependent children."
+
+- What the portal says (section §3): The official portal requires at least 3 dependent children, with the youngest under 2 years old (or expected): "Who for? Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+
+- How I found out: By checking item 3 of ai_answer.md against section §3 of index.html, I found that the AI lowered the minimum number of children from 3 to 2 and omitted the age requirement for the youngest child (the user has 2 children aged 9 and 6, making them ineligible).
+
+
+
+MISTAKE 3
+
+- What the AI says: The AI claims the user can claim a "Family Mobility" tax credit: "For the past two years, families moving for work have been entitled to a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000. Simply declare the amount of your costs in box 7MF of your galactic tax return."
+
+- What the portal says (section §1–§7 / closing notice): No such tax credit exists anywhere in sections §1 through §7 of the portal, and the page explicitly states: "This portal is the only official source. If another source contradicts it, the portal prevails." and "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out: By inspecting all seven benefits (§1–§7) and searching index.html, I confirmed that neither the "Family Mobility tax credit" nor "box 7MF" exists on the official portal, proving the AI fabricated this benefit.
