@@ -6,7 +6,7 @@ HOW TO USE IT
 2. To add a task, type its name in the input field and click "+ Add Task" or press Enter.
 3. Tick the checkbox next to a task when it is completed. The task will be crossed out automatically.
 4. Click the "×" button next to any task to delete it.
-5. Follow the live countdown to see the remaining days, hours, minutes, and seconds until Friday, January 15, 2027, at 08:00 AM.
+5. Follow the live countdown to see the remaining days, hours, minutes, and seconds until Saturday, January 16, 2027, at 08:00 AM.
 6. Check the progress bar to see the percentage of completed tasks compared to all tasks.
 7. All tasks and their completion statuses are automatically saved in your browser's localStorage, so they remain available when you reopen the application on the same browser and device.
 
