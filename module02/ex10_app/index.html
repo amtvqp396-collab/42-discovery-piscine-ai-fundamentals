@@ -467,7 +467,7 @@
             </div>
 
             <p class="target-date">
-                📅 Friday, January 15, 2027<br>
+                📅 Saturday, January 16, 2027<br>
                 🕗 08:00 AM
             </p>
         </section>
@@ -548,8 +548,8 @@
 
         const STORAGE_KEY = "moving_planner_tasks_v1";
 
-        // Local device time: January 15, 2027 at 08:00 AM.
-        const MOVING_DATE = new Date(2027, 0, 15, 8, 0, 0);
+        // Local device time: January 16, 2027 at 08:00 AM (35 days from Dec 12, 2026).
+        const MOVING_DATE = new Date(2027, 0, 16, 8, 0, 0);
 
         /* =========================
            DOM ELEMENTS
@@ -582,12 +582,8 @@
             try {
                 const savedTasks = localStorage.getItem(STORAGE_KEY);
 
-                if (savedTasks === null) {
-                    return [
-                        { id: "default-1", text: "Pack fragile kitchen items and label boxes", completed: true },
-                        { id: "default-2", text: "Confirm spaceship transport tickets to Magrathea", completed: false },
-                        { id: "default-3", text: "Cancel Light City internet and utility subscriptions", completed: false }
-                    ];
+                if (!savedTasks) {
+                    return [];
                 }
 
                 const parsedTasks = JSON.parse(savedTasks);
